@@ -3,7 +3,7 @@ from fractions import Fraction
 from ..orders.api import catalog
 from ..sweeps.api import drives, normalize, verified_passes
 from ..values import Refusal, label, missing, record
-from .contracts import Bench, LinearScale, stations
+from .contracts import Bench, ProjectiveScale, stations
 
 
 def diagnose(anchors, rows, marks):
@@ -16,11 +16,15 @@ def diagnose(anchors, rows, marks):
     first = normalized[0]
     if any(first != row for row in normalized[1:]):
         return {**report, 'status': 'disagreement'}
-    guide = LinearScale.between(anchors[0], anchors[-1], first[0], first[-1])
-    if guide.gain <= 0 or list(map(guide.at, anchors)) != first:
+    guide = ProjectiveScale.fit(anchors, first)
+    if guide is None or not guide.valid(anchors, first):
         return {**report, 'status': 'off-scale'}
     positions = {str(x): str(guide.at(x)) for x in marks}
-    return {**report, 'status': 'sound', 'positions': positions, 'points': list(map(str, first))}
+    model = {'kind': 'affine' if guide.c == 0 else 'perspective',
+             'a': str(guide.a), 'b': str(guide.b), 'c': str(guide.c),
+             'pole': None if guide.pole is None else str(guide.pole)}
+    return {**report, 'status': 'sound', 'positions': positions, 'points': list(map(str, first)),
+            'projection': model}
 
 
 def inspect(log, data):

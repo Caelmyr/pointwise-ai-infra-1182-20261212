@@ -4,17 +4,14 @@ from ..plates.api import stock
 from ..plates.contracts import Impression, compatible, read_as
 from ..seats.api import live
 from ..seats.contracts import admits
+from ..survey.api import certificate
+from ..survey.contracts import native_at
 from ..values import Refusal, label, missing, number, record
 from .rules import Ticket
 
 
 def issuance(log, glass, cut):
     return next((row for row in log.series(glass, 'pick') if row['body']['request']['order'] == cut), None)
-
-
-def position(log, ticket, plate, active):
-    old = plate['body']['cuts'][ticket.order]
-    return Fraction(old['native']), log.tail(ticket.glass, 'seat', plate['body']['mounted_at'])
 
 
 def build(log, ticket):
@@ -26,8 +23,13 @@ def build(log, ticket):
     shape = guide['shape']
     if not compatible(shape, ticket.reader):
         raise Refusal('reader', 'the reader cannot use this plate')
-    active = live(log, glass)
-    native, opening = position(log, ticket, plate, active)
+    # The plate stores glass marks, not fixed bench coordinates: after a legal
+    # seat change the same physical impression is addressed through the active
+    # seat's own certificate and receiving opening.
+    opening = live(log, glass)
+    proof = certificate(log, glass, opening['body']['certificate'])
+    mark = guide['cuts'][ticket.order]['mark']
+    native = native_at(proof['body'], Fraction(mark))
     if not admits(opening['body'], native):
         raise Refusal('aperture', 'intersection is outside the receiving opening')
     payload = Impression(shape, native).press()
