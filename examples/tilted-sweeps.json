@@ -1,0 +1,164 @@
+[
+  {
+    "glass": "review",
+    "seat": "first",
+    "pass": "out",
+    "samples": [
+      {
+        "mark": 0,
+        "native": "0"
+      },
+      {
+        "mark": 2,
+        "native": "10"
+      },
+      {
+        "mark": 4,
+        "native": "120/7"
+      },
+      {
+        "mark": 6,
+        "native": "45/2"
+      },
+      {
+        "mark": 8,
+        "native": "80/3"
+      }
+    ]
+  },
+  {
+    "glass": "review",
+    "seat": "first",
+    "pass": "back",
+    "samples": [
+      {
+        "mark": 0,
+        "native": "0"
+      },
+      {
+        "mark": 2,
+        "native": "10"
+      },
+      {
+        "mark": 4,
+        "native": "120/7"
+      },
+      {
+        "mark": 6,
+        "native": "45/2"
+      },
+      {
+        "mark": 8,
+        "native": "80/3"
+      }
+    ]
+  },
+  {
+    "glass": "review",
+    "seat": "second",
+    "pass": "out",
+    "samples": [
+      {
+        "mark": 0,
+        "native": "5"
+      },
+      {
+        "mark": 2,
+        "native": "18"
+      },
+      {
+        "mark": 4,
+        "native": "80/3"
+      },
+      {
+        "mark": 6,
+        "native": "230/7"
+      },
+      {
+        "mark": 8,
+        "native": "75/2"
+      }
+    ]
+  },
+  {
+    "glass": "review",
+    "seat": "second",
+    "pass": "back",
+    "samples": [
+      {
+        "mark": 0,
+        "native": "5"
+      },
+      {
+        "mark": 2,
+        "native": "18"
+      },
+      {
+        "mark": 4,
+        "native": "80/3"
+      },
+      {
+        "mark": 6,
+        "native": "230/7"
+      },
+      {
+        "mark": 8,
+        "native": "75/2"
+      }
+    ]
+  },
+  {
+    "glass": "review",
+    "seat": "distorted",
+    "pass": "out",
+    "samples": [
+      {
+        "mark": 0,
+        "native": "0"
+      },
+      {
+        "mark": 2,
+        "native": "10"
+      },
+      {
+        "mark": 4,
+        "native": "127/7"
+      },
+      {
+        "mark": 6,
+        "native": "45/2"
+      },
+      {
+        "mark": 8,
+        "native": "80/3"
+      }
+    ]
+  },
+  {
+    "glass": "review",
+    "seat": "distorted",
+    "pass": "back",
+    "samples": [
+      {
+        "mark": 0,
+        "native": "0"
+      },
+      {
+        "mark": 2,
+        "native": "10"
+      },
+      {
+        "mark": 4,
+        "native": "127/7"
+      },
+      {
+        "mark": 6,
+        "native": "45/2"
+      },
+      {
+        "mark": 8,
+        "native": "80/3"
+      }
+    ]
+  }
+]

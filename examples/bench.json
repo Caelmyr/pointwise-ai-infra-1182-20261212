@@ -1,0 +1,72 @@
+[
+  {
+    "glass": "review",
+    "seat": "first",
+    "certificate": "a",
+    "positions": [
+      {
+        "mark": 0,
+        "native": "0"
+      },
+      {
+        "mark": 2,
+        "native": "10"
+      },
+      {
+        "mark": 4,
+        "native": "120/7"
+      },
+      {
+        "mark": 5,
+        "native": "20"
+      },
+      {
+        "mark": 6,
+        "native": "45/2"
+      },
+      {
+        "mark": 7,
+        "native": "420/17"
+      },
+      {
+        "mark": 8,
+        "native": "80/3"
+      }
+    ]
+  },
+  {
+    "glass": "review",
+    "seat": "second",
+    "certificate": "b",
+    "positions": [
+      {
+        "mark": 0,
+        "native": "5"
+      },
+      {
+        "mark": 2,
+        "native": "18"
+      },
+      {
+        "mark": 4,
+        "native": "80/3"
+      },
+      {
+        "mark": 5,
+        "native": "30"
+      },
+      {
+        "mark": 6,
+        "native": "230/7"
+      },
+      {
+        "mark": 7,
+        "native": "106/3"
+      },
+      {
+        "mark": 8,
+        "native": "75/2"
+      }
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+[project]
+name = 'glassdesk'
+version = '0.1.0'
+description = 'Optical workshop glass position and impression desk'
+requires-python = '>=3.11'
+dependencies = []

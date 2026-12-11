@@ -1,0 +1,33 @@
+{
+  "glass": "review",
+  "title": "East hall display glass",
+  "anchors": [
+    0,
+    2,
+    4,
+    6,
+    8
+  ],
+  "cuts": [
+    {
+      "name": "edge",
+      "mark": 2,
+      "caption": "trial edge"
+    },
+    {
+      "name": "body",
+      "mark": 4,
+      "caption": "body impression"
+    },
+    {
+      "name": "middle",
+      "mark": 5,
+      "caption": "middle impression"
+    },
+    {
+      "name": "end",
+      "mark": 7,
+      "caption": "outer impression"
+    }
+  ]
+}
